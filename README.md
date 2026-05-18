@@ -2,6 +2,8 @@
 
 Documentação estática do Design System da Konsi — tokens, componentes e padrões para produtos Flutter.
 
+![Preview do Konsi Design System](assets/docs/preview.jpg)
+
 ## Visão Geral
 
 O Konsi DS é a fonte de verdade visual para os produtos da Konsi. Ele reúne em um único lugar todos os fundamentos de design, componentes reutilizáveis, diretrizes de marca e padrões de conteúdo utilizados no desenvolvimento dos aplicativos Flutter.
